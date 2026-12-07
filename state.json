@@ -14,5 +14,9 @@
   "SMHBUSDT:price_below:433": {
     "alerted": true,
     "last_alert_date": "2026-12-07"
+  },
+  "SMHBUSDT:price_below:432": {
+    "alerted": true,
+    "last_alert_date": "2026-12-07"
   }
 }
