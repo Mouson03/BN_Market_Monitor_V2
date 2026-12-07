@@ -3,6 +3,9 @@ pushplus_token: "b4fd77993f9f4a0aa19976ee1fb17d20"
 
 # 监控规则列表，可配置多条；每条规则独立去重、独立提醒
 rules:
+#坚定等488，别改了
+#坚定等488，别改了
+#坚定等488，别改了
 #第一个用于随时更改，不用就把数值改为0
   - symbol: SMHBUSDT        # 币安交易对（API 写法，无斜杠）
     alert_type: price_below # price_below=价格低于时提醒 / price_above=价格高于时提醒
